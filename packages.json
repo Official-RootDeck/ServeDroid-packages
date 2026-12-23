@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "repository": {
+    "name": "ServeDroid Packages",
+    "description": "Runtime packages for ServDroid",
+    "url": "https://github.com/Official-RootDeck/ServeDroid-packages",
+    "maintainer": "Official-RootDeck"
+  },
+  "packages": []
+}
