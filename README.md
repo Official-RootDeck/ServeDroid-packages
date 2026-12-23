@@ -100,6 +100,10 @@ This repository is intentionally focused on server and development workflows. De
 
 The package list is a curated subset, not a replacement for the complete Termux repository. If a new service or workload is introduced, add its required packages and full dependency closure rather than adding unrelated packages.
 
-## License and attribution
+## License
 
-Package software remains subject to the licenses of its respective upstream projects. Package metadata and artifacts are sourced from the Termux project. Refer to each package's upstream project and license for applicable terms.
+The original repository materials, including the curated package manifest structure, selection, and documentation, are licensed under the GNU General Public License v3.0 (GPL-3.0). See [`LICENSE`](./LICENSE) for the complete license text.
+
+The packages listed in the manifest are third-party software. Their source code, binaries, names, and associated copyrights remain subject to their respective upstream licenses and terms. This repository does not relicense those third-party packages under GPL-3.0.
+
+Package metadata and artifacts are sourced from the Termux project. Refer to each package's upstream project and license for applicable terms.
